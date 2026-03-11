@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Configuración de Perfil - KIAI</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body class="p-4 bg-light">
+
+<div class="container container-kiai-compact p-5 bg-white shadow-lg">
+    
+    <div class="header-empresa mb-5">
+        <div class="flecha-regresar">
+            <i class="bi bi-arrow-left-short"></i>
+        </div>
+        <h2 class="titulo-seccion">Empresa</h2>
+    </div>
+
+    <form id="formEmpresa">
+        
+        <div class="row g-3 mb-4">
+            <div class="col-md-4">
+                <label class="form-label text-secondary small">Tipo de persona *</label>
+                <select class="form-select">
+                    <option value="" selected disabled>Seleccione un tipo</option>
+                    <option value="1">1 - Persona Jurídica</option>
+                    <option value="2">2 - Persona Natural</option>
+                </select>
+            </div>
+            <div class="col-md-4">
+                <label class="form-label text-secondary small">Documento *</label>
+                <input type="text" class="form-control" placeholder="Ingrese documento">
+            </div>
+            <div class="col-md-4">
+                <label class="form-label text-secondary small">DV *</label>
+                <input type="text" class="form-control" placeholder="DV">
+            </div>
+
+            <div class="col-md-4">
+                <label class="form-label text-secondary small">Nombres</label>
+                <input type="text" class="form-control" placeholder="Ingrese nombres">
+            </div>
+            <div class="col-md-4">
+                <label class="form-label text-secondary small">Apellidos</label>
+                <input type="text" class="form-control" placeholder="Ingrese apellidos">
+            </div>
+            <div class="col-md-4">
+                <label class="form-label text-secondary small">Razón social *</label>
+                <input type="text" class="form-control" placeholder="Ingrese razón social">
+            </div>
+
+            <div class="col-md-6">
+                <label class="form-label text-secondary small">Correo *</label>
+                <input type="email" class="form-control" placeholder="ejemplo@correo.com">
+            </div>
+            <div class="col-md-6">
+                <label class="form-label text-secondary small">Teléfono *</label>
+                <input type="text" class="form-control" placeholder="Ingrese teléfono">
+            </div>
+            <div class="col-md-6">
+                <label class="form-label text-secondary small">Correo de reenvío</label>
+                <input type="email" class="form-control" placeholder="correo@reenvio.com">
+            </div>
+            <div class="col-md-6">
+                <label class="form-label text-secondary small">SuscCertificadoPropio</label>
+                <select class="form-select">
+                    <option value="" selected disabled>Seleccione opción (0-9)</option>
+                    <option value="0">0</option><option value="1">1</option><option value="2">2</option>
+                    <option value="3">3</option><option value="4">4</option><option value="5">5</option>
+                    <option value="6">6</option><option value="7">7</option><option value="8">8</option>
+                    <option value="9">9</option>
+                </select>
+            </div>
+            <div class="col-md-6">
+                <label class="form-label text-secondary small">Régimen tributario *</label>
+                <select class="form-select">
+                    <option value="" selected disabled>Seleccione régimen</option>
+                    <option value="48">Responsable (48)</option>
+                    <option value="49">No responsable (49)</option>
+                </select>
+            </div>
+            <div class="col-md-6">
+                <label class="form-label text-secondary small">Obligaciones</label>
+                <select class="form-select">
+                    <option value="" selected disabled>Seleccione obligaciones</option>
+                    <option>O-13 / Gran contribuyente</option>
+                    <option>O-15 / Autorretenedor</option>
+                    <option>O-23 / Agente de retención...</option>
+                    <option>O-47 / Régimen simple...</option>
+                    <option>R-99-PN / No responsable</option>
+                </select>
+            </div>
+        </div>
+
+        <div class="mb-4">
+            <label class="form-label text-secondary small">Logo</label>
+            <div class="logo-container-custom d-flex align-items-center gap-3 p-4">
+                <button type="button" class="btn btn-turquesa" onclick="document.getElementById('inputLogo').click()">
+                    <i class="bi bi-upload"></i> Subir archivo
+                </button>
+                <input type="file" id="inputLogo" class="visually-hidden" accept="image/*">
+            </div>
+        </div>
+
+        <h5 class="subtitulo-seccion">Geografía</h5>
+        <div class="row g-3 mb-4">
+            <div class="col-md-6">
+                <label class="form-label text-secondary small">País *</label>
+                <select class="form-select" id="selectPais"><option>Colombia</option></select>
+            </div>
+            <div class="col-md-6">
+                <label class="form-label text-secondary small">Departamento</label>
+                <select class="form-select" id="selectDepto"><option>Seleccione departamento</option></select>
+            </div>
+            <div class="col-md-6">
+                <label class="form-label text-secondary small">Ciudad</label>
+                <select class="form-select" id="selectCiudad"><option>Seleccione ciudad</option></select>
+            </div>
+            <div class="col-md-6">
+                <label class="form-label text-secondary small">Dirección *</label>
+                <input type="text" class="form-control" placeholder="Dirección completa">
+            </div>
+        </div>
+
+        <h5 class="subtitulo-seccion">Habilitaciones</h5>
+        <div class="row g-3 mb-4">
+            <div class="col-md-6">
+                <label class="form-label text-secondary small">TestSetId Facturación</label>
+                <input type="text" class="form-control" placeholder="Ingrese el TestSetId">
+                <a href="#" class="small text-orange">¿Cómo obtener el TestSetId?</a>
+            </div>
+            <div class="col-md-6">
+                <label class="form-label text-secondary small">TestSetId Empleador</label>
+                <input type="text" class="form-control" placeholder="Ingrese el TestSetId">
+                <a href="#" class="small text-orange">¿Cómo obtener el TestSetId?</a>
+            </div>
+        </div>
+
+     <div class="d-flex align-items-center mt-5 border-top pt-4">
+    <button type="button" class="btn btn-outline-secondary px-4">Cancelar</button>
+    
+    <button type="button" class="btn btn-outline-warning px-4 ms-auto" onclick="location.reload()">Limpiar</button>
+    
+    <button type="submit" class="btn btn-success px-4 btn-guardar">Guardar cambios</button>
+</div>
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

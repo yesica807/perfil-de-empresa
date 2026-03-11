@@ -1,0 +1,110 @@
+/* Variables de color de KIAI */
+:root {
+    --kiai-orange: #EF781B; /* Naranja principal */
+    --kiai-turquesa: #87CBC2; /* Turquesa para el logo */
+}
+
+/* Tipografía Poppins */
+body {
+    font-family: 'Poppins', sans-serif;
+}
+
+/* --- AJUSTE DE TAMAÑO DEL FORMULARIO --- */
+.container-kiai-compact {
+    max-width: 900px; /* Ancho máximo compacto como estaba antes */
+    margin-left: auto;
+    margin-right: auto;
+    border-radius: 20px;
+}
+
+/* Flecha Creativa */
+.header-empresa {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.flecha-regresar {
+    width: 40px;
+    height: 40px;
+    background-color: #fff;
+    border: 1px solid #e1e8ed;
+    color: var(--kiai-orange);
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 24px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.flecha-regresar:hover {
+    background-color: var(--kiai-orange);
+    color: white;
+    transform: scale(1.1);
+}
+
+/* Títulos y Subtítulos */
+.titulo-seccion {
+    font-weight: 700;
+    margin: 0;
+}
+
+.subtitulo-seccion {
+    font-weight: 600;
+    color: #495057;
+    margin-top: 40px;
+    margin-bottom: 20px;
+    border-left: 4px solid var(--kiai-orange);
+    padding-left: 10px;
+}
+
+/* ILUMINACIÓN BONITA AL MOVER EL MOUSE Y HACER CLICK */
+.form-control, .form-select {
+    border-radius: 8px;
+    border: 1px solid #dce1e7;
+    transition: all 0.2s ease;
+}
+
+/* Iluminación al pasar el mouse (hover) y al seleccionar (focus) */
+.form-control:hover, .form-select:hover,
+.form-control:focus, .form-select:focus {
+    border-color: var(--kiai-orange);
+    box-shadow: 0 0 0 4px rgba(239, 120, 27, 0.2); /* Resplandor naranja suave */
+    outline: none;
+}
+
+/* SECCIÓN LOGO COLOR TURQUESA */
+.logo-container-custom {
+    background-color: rgba(135, 203, 194, 0.1) !important; /* Turquesa KIAI muy claro */
+    border: 2px dashed var(--kiai-turquesa) !important;
+    border-radius: 12px;
+}
+
+.btn-turquesa {
+    background-color: var(--kiai-turquesa);
+    color: white;
+    border: none;
+    padding: 8px 20px;
+    border-radius: 8px;
+    font-weight: 500;
+}
+
+.btn-turquesa:hover {
+    background-color: #7abeb5;
+}
+
+/* Otros estilos */
+.text-orange {
+    color: var(--kiai-orange);
+    text-decoration: none;
+}
+
+/* Espaciado para el botón de guardar */
+.btn-guardar {
+    background-color: #EF781B !important;
+    border-color: #EF781B !important;
+    margin-left: 15px; /* Crea el espacio donde pusiste la marca amarilla */
+}
+
